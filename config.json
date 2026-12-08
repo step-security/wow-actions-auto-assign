@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "wow-actions/auto-assign",
+    "synced_tag": "v3.0.2",
+    "synced_commit": "67fafa03df61d7e5f201734a2fa60d1ab111880d",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@4.19.0",
+    "node_version": "24",
+    "script": "build"
+  }
+}
